@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["*"]
+    },
+    "ignoreDeprecations": "6.0",
+    "noEmit": true,
+    "allowJs": true,
+    "types": ["node", "react", "react-dom"]
+  },
+  "include": ["backend/**/*", "frontend/**/*", "shared/**/*", "backend"],
+  "exclude": ["node_modules", "dist"]
+}
